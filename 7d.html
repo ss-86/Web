@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <button onclick="console.log(convertToF(35));">Convert 35 C to F</button>
+        <button onclick="console.log(convertToC(95));">Convert 95 F to C</button>
+        <button onclick="console.log(convertTemp(95, 'F'));">Temp Convert</button>
+        <script>
+
+          function convertTemp(deg, unit){
+            let result;
+            if (unit == 'C') {
+              result = `${deg}${unit} equals ${convertToF(deg)}F`;
+              return result;
+            }
+              else if (unit == 'F') {
+                result = `${deg}${unit} equals ${convertToC(deg)}C`;
+                return result;
+           }
+
+                else alert('Only C and F are allowed');
+          }
+          function convertToC(fahrenheit){
+            let celsius = (fahrenheit - 32) * 5 / 9;
+            return celsius;
+          }
+          function convertToF(celsius){
+            let fahrenheit = (celsius * 9 / 5) + 32;
+            return fahrenheit;
+          }
+        </script>
+    </body>
+</html>

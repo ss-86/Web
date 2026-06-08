@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>7k exercise</title>
+    </head>
+    <body>
+
+        <p>
+            <button onclick="addToC(1);">Add to Cart</button>
+            <button onclick="addToC(2);">+2</button>
+            <button onclick="addToC(3);">+3</button>
+            <button onclick="cartQ = 0; cartDisplay.innerHTML = 'Cart is empty'">Empty Cart</button>
+        </p>
+        <p>
+            <button onclick="remFromC(1);">Remove from cart</button>
+            <button onclick="remFromC(2);">-2</button>
+            <button onclick="remFromC(3);">-3</button>
+
+        </p>
+
+        <p class="js-quantity"></p>
+
+        <script>
+          let cartDisplay = document.querySelector('.js-quantity');
+          const maxQ = 10;
+          let cartQ = Number(localStorage.getItem('cartQ')) || 0;
+          cartDisplay.innerHTML = `${cartQ} items in cart`;
+          function addToC(value){
+            if ((cartQ + value) > maxQ) {alert('not enough space');}
+              else cartQ += value;
+            cartDisplay.innerHTML = `${cartQ} items in cart`;
+            localStorage.setItem('cartQ', JSON.stringify(cartQ));
+          }
+
+          function remFromC(value){
+            if (cartQ - value < 0) alert('not enough items in cart');
+              else cartQ -= value;
+            cartDisplay.innerHTML = `${cartQ} items in cart`;
+            localStorage.setItem('cartQ', JSON.stringify(cartQ));
+          }
+
+        </script>
+
+
+    </body>
+</html>

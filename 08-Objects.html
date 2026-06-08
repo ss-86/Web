@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Objects</title>
+    </head>
+    <body>
+        <script>
+          const obj1 = {
+            msg: 'greetings'
+          };
+          const obj2 = {
+            msg: 'greetings',
+            price: 5
+          };
+          const obj3 = obj1;
+          console.log(obj1);
+          console.log(obj2);
+          console.log(obj1.msg == obj2.msg);
+          console.log(obj3 === obj1);
+
+          // const msg = obj2.msg
+          const {msg, price} = obj2;
+          console.log(msg);
+          console.log(price);
+
+          const obj4 = {
+            msg,
+            method() {
+              console.log('method');
+            }
+          };
+
+          console.log(obj4.msg);
+          obj4.method();
+        </script>
+    </body>
+</html>

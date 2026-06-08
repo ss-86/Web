@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>New msgs</title>
+    </head>
+
+    <body>
+        <button onclick="start()" class="js-start-button">Start</button>
+        <p><button onclick="addToCart()">Add to cart</button></p>
+        <p class="js-output">Msg count: </p>
+        <p><input class="js-input"> <button onclick="updateTitle();">check</button></p>
+        <p><button onclick="msgCount++">Add</button><button onclick="lessMsg()">Remove</button></p>
+
+        <script>
+          const startButton = document.querySelector('.js-start-button');
+          const jsOut = document.querySelector('.js-output');
+          const add = () => {console.log(2 + 3)}
+          let timeOutId;
+          let msgCount = 0;
+          let jsIn = document.querySelector('.js-input');
+
+          function lessMsg(){
+            if (msgCount > 0) msgCount--;
+              else console.log('no msgs');
+          }
+          setInterval(() => {
+            jsOut.innerHTML = `Msg count: ${msgCount}`;
+            if (document.title === `New msgs` && msgCount > 0) document.title = `${msgCount} New msgs`;
+              else document.title = `New msgs`;
+            }, 1000);
+
+          // function updateTitle(){
+          //   if(jsIn.value){
+          //     msgCount = jsIn.value;
+          //     document.title = 'new msgs';
+          //     }
+          //     else document.title = 'No msgs';
+          // }
+
+          function addToCart(){
+            if (timeOutId) {clearTimeout(timeOutId)};
+            jsOut.innerHTML = 'Adding....';
+            timeOutId = setTimeout(() => {jsOut.innerHTML = ''}, 3000);
+          }
+
+          function runTwice(func){
+            func();
+            func();
+          }
+
+          function start() {
+            startButton.innerHTML = 'Loading...';
+            setTimeout(() => {startButton.innerHTML = 'Finished';}, 2000);
+          }
+
+        </script>
+    </body>
+
+</html>

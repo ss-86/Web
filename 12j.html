@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>12j exercise</title>
+        </head>
+        <body>
+            <script>
+                const multiply = (x, y) => x * y;
+
+                function countPositive(arr){
+                  let counter = 0;
+                  arr.forEach((item) => {if (item > 0) counter++});
+                  return counter;
+                }
+
+                function addNum(arr, num){
+                  return arr.map((value) =>  value + num);
+                }
+
+                let arr1 = ['apple', 'orange', 'egg', 'egg', 'egg'];
+
+                function removeEgg(arr){
+                  let eggsRemoved = 0;
+                  return arr.filter((food) => {
+                    if(food === 'egg' && eggsRemoved < 2) {
+                      eggsRemoved++;
+                      return false;
+                    }
+                    return true;
+                  })
+                }
+
+            </script>
+        </body>
+    </html>

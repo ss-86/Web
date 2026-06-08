@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>6k exercise</title>
+    </head>
+    <body>
+        <script>
+          const maxQ = 10;
+          let cartQ = 0;
+        </script>
+        <p>
+            <button onclick="alert(`Cart Quantity: ${cartQ}`);">Show Quantity</button>
+            <button onclick="
+            cartQ + 1 > maxQ ? alert('Sorry, cart is full') : cartQ++ ;">Add to Cart</button>
+            <button onclick="
+            cartQ + 2 > maxQ ? alert('Sorry, cart is full') : cartQ += 2;">+2</button>
+            <button onclick="
+            cartQ + 3 > maxQ ? alert('Sorry, cart is full') : cartQ += 3;">+3</button>
+            <button onclick="cartQ = 0; alert('Cart was reset');">Reset Cart</button>
+        </p>
+        <p>
+            <button onclick="
+            cartQ - 1 < 0 ? alert('Not enough items in cart') : cartQ--;">Remove from cart</button>
+            <button onclick="
+            cartQ - 2 < 0 ? alert('Not enough items in cart') : cartQ -= 2;">-2</button>
+            <button onclick="
+            cartQ - 3 < 0 ? alert('Not enough items in cart') : cartQ -= 3;">-3</button>
+
+        </p>
+
+
+    </body>
+</html>

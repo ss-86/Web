@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>8a exercise</title>
+    </head>
+    <body>
+        <script>
+          const basketball = {
+            name: 'basketball',
+            price: 2095
+          }
+          console.log(basketball.name);
+          console.log(basketball.price/100);
+          basketball.price += 500;
+          console.log(basketball.price/100);
+          basketball['delivery-time'] = '3 days';
+          console.log(basketball['delivery-time']);
+
+          const laptop = {
+            brand: 'asus',
+            price: 5000
+          };
+
+          const desktop = {
+            brand: 'acer',
+            price: 4000
+          };
+
+          function compare(p1, p2){
+            p1.price < p2.price ? console.log(`${p1.brand} is cheaper`) : console.log(`${p2.brand} is cheaper`);
+          }
+          compare(laptop, desktop);
+
+        </script>
+    </body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>7k exercise</title>
+    </head>
+    <body>
+        <script>
+          const maxQ = 10;
+          let cartQ = 0;
+          function updQ(value){
+            cartQ + value > maxQ ? alert('Sorry, not enough space in cart.') : cartQ += value;
+          }
+        </script>
+        <p>
+            <button onclick="alert(`Cart Quantity: ${cartQ}`);">Show Quantity</button>
+            <button onclick="updQ(1);">Add to Cart</button>
+            <button onclick="updQ(2);">+2</button>
+            <button onclick="updQ(3);">+3</button>
+            <button onclick="cartQ = 0; alert('Cart was reset');">Reset Cart</button>
+        </p>
+        <p>
+            <button onclick="updQ(-1);">Remove from cart</button>
+            <button onclick="updQ(-2);">-2</button>
+            <button onclick="updQ(-3);">-3</button>
+
+        </p>
+
+
+    </body>
+</html>

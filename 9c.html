@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>9c exercise</title>
+    </head>
+
+    <body>
+
+        <button onclick="wrt('heads');">heads</button>
+        <button onclick="wrt('tails');">tails</button>
+        <p class="js-paragraph"></p>
+
+        <script>
+          function wrt(x){
+            document.querySelector('.js-paragraph').innerHTML = x;
+          }
+        </script>
+    </body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>10d exercise</title>
+
+        <style>
+
+            .button{
+                font-size: 25px;
+                padding: 15px;
+                border: none;
+                border-radius: 10px;
+                background-color: black;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+                margin-left: 25px;
+            }
+
+            .button-pressed{
+                padding: 25px;
+                background-color: gray;
+                color: black;
+            }
+        </style>
+    </head>
+
+    <body>
+        <button onclick="buttonPress(gButton);" class="js-g-button button">Gaming</button>
+        <button onclick="buttonPress(mButton);" class="js-m-button button">Music</button>
+        <button onclick="buttonPress(tButton);" class="js-t-button button">Tech</button>
+
+        <script>
+          let gButton = document.querySelector('.js-g-button');
+          let mButton = document.querySelector('.js-m-button');
+          let tButton = document.querySelector('.js-t-button');
+
+          function buttonPress(buttonName){
+            if (!buttonName.classList.contains('button-pressed')) {
+              turnOffOthers();
+              buttonName.classList.add('button-pressed');
+            }
+            else buttonName.classList.remove('button-pressed');
+          }
+
+          function turnOffOthers(){
+            const otherButton = document.querySelector('.button-pressed');
+              if (otherButton) otherButton.classList.remove('button-pressed');
+          }
+        </script>
+    </body>
+</html>

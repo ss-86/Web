@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+
+        <title>TODO list</title>
+        <style>
+
+            .todolist{
+                font-size: 20px;
+                font-weight: bold;
+
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h1>Todo List</h1>
+        <input onkeydown="if (event.key == 'Enter') addToList();" class="inputElement" placeholder="Todo item">
+        <input class="dateElement" type="date">
+        <button onclick="addToList()">Add</button>
+        <button onclick="clearList()">Clear</button>
+        <!--<p class="op"></p>-->
+        <ul class="js-ul todolist"></ul>
+
+        <script src="scripts/11-todo.js">
+        </script>
+
+    </body>
+
+</html>

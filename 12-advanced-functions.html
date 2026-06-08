@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Advanced Functions</title>
+    </head>
+
+    <body>
+        <button onclick="" class="js-button">Click!</button>
+
+        <script>
+          const clickButton = document.querySelector('.js-button');
+          function clickFunc() {console.log('clicked');};
+
+          clickButton.addEventListener('click', clickFunc);
+          // clickButton.removeEventListener('click', clickFunc);
+          clickButton.addEventListener('click', ()=> {console.log('clicked2');});
+
+          console.log([1, -3, 5].filter((v, index) => {
+            if (v>= 0) return true;
+              else return false;
+          }));
+
+          console.log([1, -3, 5].filter((v, index) => {
+            return v >= 0;
+          }));
+
+          console.log([1,2,3,-4].map((value, index) => value * 5));
+          console.log([1,2,3,-4].map((value, index) => index));
+          // let greet = 'Hello';
+          // let greet2 = 'Hi';
+
+          // const func1 = function(){
+          //   console.log('Hello2');
+          // };
+
+          // function flipVar(x, y) {
+          //   let tmpVar = x;
+          //   x = y;
+          //   y = tmpVar;
+          //   return [x, y];
+          // }
+          // function greeting(){
+          //     console.log(greet);
+          //     [greet, greet2] = flipVar(greet, greet2);
+          //   }
+
+          //  const object1 = {
+          //     num: 2,
+          //     func: function(){
+          //       console.log('hello3');
+          //     }
+          //   }
+
+          //  function display(parameter){
+          //    console.log(parameter);
+          //  }
+
+          //  function run(param){
+          //    param()
+          //  }
+
+          //  setInterval(object1.func, 5000);
+
+          // ============================
+          // ============================
+
+          /*
+          ['make dinner', 'wash dishes', 'watch movie'].forEach((x, y) => {
+            console.log(`${y}. ${x}`);
+            }
+          );
+
+          const regularFunction = function(){console.log('hello');};
+          const arrowFunction = (x) => {console.log(x + 1);};
+          const addOne = number => console.log(number + 1);
+          const oneLine = () =>  2 + 3;
+
+          arrowFunction('hello');
+          console.log(oneLine());
+          addOne(5);
+
+          const obj2 = {
+           func1(x) {return x *8}
+          };
+          */
+
+        </script>
+    </body>
+
+</html>

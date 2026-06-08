@@ -1,0 +1,40 @@
+            .body {
+                font-family: Arial;
+            }
+
+            .listItems,
+            .todoInputGrid{
+                display: grid;
+                grid-template-columns: 250px 200px 100px;
+                font-size: 20px;
+                column-gap: 10px;
+                row-gap: 10px;
+                align-items: center;
+            }
+
+            .todoInputGrid{
+                align-items: stretch;
+                margin-bottom: 10px;
+            }
+
+
+            .inputBox,
+            .dateBox{
+                font-size: 15px;
+                padding: 6px;
+
+            }
+
+            .addButton,
+            .delButton{
+                background-color: green;
+                color: white;
+                border: none;
+                font-size: 15px;
+                cursor: pointer;
+            }
+
+            .delButton{
+                background-color: darkred;
+                padding: 10px;
+            }

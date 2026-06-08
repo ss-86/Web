@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+
+    <body>
+        <p>
+            YouTube subscribe button
+        </p>
+        <button class='js-button' onclick="swtch();">Subscribe</button>
+
+        <script>
+          function swtch(){
+            x = document.querySelector('.js-button');
+            x.innerText == 'Subscribe' ? x.innerHTML = 'Subscribed' : x.innerHTML = 'Subscribe';
+         }
+        </script>
+    </body>
+</html>

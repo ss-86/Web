@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(25, 25, 25);
+    color: white;
+    font-family: Arial;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.move-button{
+    background-color: transparent;
+    border: 3px solid  white;
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    margin-left: 25px;
+    cursor: pointer;
+}
+
+.title{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.move-icon {
+    height: 50px;
+    cursor: pointer;
+}
+
+.reset-button,
+.auto-play-button,
+.confirm-button{
+    padding: 8px 15px;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+}
+
+.result{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 50px;
+
+}
+
+.score {
+    margin-top: 60px;
+}

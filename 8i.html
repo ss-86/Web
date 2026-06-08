@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <button onclick="
+            guess = 'heads';
+            coinFlip(guess);
+            ">HEADS</button>
+        <button onclick="
+            guess = 'tails';
+            coinFlip(guess);
+            ">TAILS</button>
+        <script>
+          let guess;
+          let score = {usr: 0, cpu: 0};
+
+          function coinFlip(guess){
+            let rndm = Math.random();
+            let flip;
+            let result;
+            if (rndm <= 0.5) flip = 'heads';
+              else flip = 'tails';
+            guess === flip ? result = 'Right' :  result = 'WRONG!';
+            guess === flip ? score.usr += 1 : score.cpu += 1;
+            console.log(`You are ${result} and score is ${score.usr} for you and ${score.cpu} for PC`);
+          }
+        </script>
+    </body>
+</html>

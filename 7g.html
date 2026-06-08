@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>7g exercise</title>
+    </head>
+    <body>
+        <button onclick="console.log(convert(1, 'Miles', 'KM'));">Convert 1 Mile to KM</button>
+        <button onclick="console.log(convert(1, 'KM', 'Ft'));">Convert 1 KM to Feet</button>
+        <script>
+          function convert(value, from, to) {
+            let result;
+            let answer;
+            if (from == 'KM') {
+              if (to == 'Miles') result = value / 1.6;
+                else if (to == 'Ft') result = value * 3281;
+              answer = `${value}${from} equals ${result}${to}`;
+              return answer;
+            }
+
+            if (from == 'Miles') {
+              if (to == 'KM') result = value * 1.6;
+                else if (to == 'Ft') result = value * 5280;
+              answer = `${value}${from} equals ${result}${to}`;
+              return answer;
+            }
+
+            if (from == 'Ft'){
+              if (to == 'KM') result = value / 3281;
+                else if (to == 'Miles') result = value / 5280;
+              answer = `${value}${from} equals ${result}${to}`;
+              return answer;
+            }
+            else alert('invalid unit');
+
+          }
+
+        </script>
+    </body>
+</html>

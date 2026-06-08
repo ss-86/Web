@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Timer</title>
+    </head>
+
+    <body>
+        <p>
+            <input placeholder="time in seconds" class="js-timer">
+            <button onclick="startTimer(timerIn.value);">Start</button>
+        </p>
+        <p class="js-time-display"></p>
+
+        <script>
+          let timerIn = document.querySelector('.js-timer');
+          let timeDisplay = document.querySelector('.js-time-display');
+          let secondsLeft;
+          let intervalId;
+
+         function startTimer(x){
+            secondsLeft = x;
+            let timeOut = (secondsLeft * 1000) + 1000;
+            setTimeout(() => {clearInterval(intervalId); timeDisplay.innerHTML = 'Time is up';}, timeOut);
+            timeDisplay.innerHTML = secondsLeft;
+            intervalId = setInterval(() => {
+              secondsLeft--;
+              timeDisplay.innerHTML = secondsLeft;
+            }, 1000);
+
+         }
+
+
+          function stopTimer(){
+            timeDisplay.innerHTML = 'Time is up';
+          }
+          </script>
+    </body>
+</html>

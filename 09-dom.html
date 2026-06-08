@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>the DOM</title>
+    </head>
+
+    <body>
+        <button class="jsb2">Hello!</button>
+        <button onclick="swtch();" class="jsb">second button</button>
+
+        <script>
+
+          function swtch(){
+            x = document.querySelector('.jsb');
+            x.innerHTML == 'Hello!' ? x.innerHTML = 'Bye!' : x.innerHTML = 'Hello!';
+          }
+
+        </script>
+    </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>9d exercise</title>
+    </head>
+
+    <body>
+        <input onkeydown="if (event.key === 'Enter') updateParagraph();" placeholder="helo!" class="js-input">
+        <button onclick="updateParagraph();">Submit</button>
+        <p class="js-paragraph"></p>
+
+        <script>
+          let inputElement = document.querySelector('.js-input');
+          let para = document.querySelector('.js-paragraph');
+          function updateParagraph(){
+            para.innerHTML = 'Your name is ' + inputElement.value;
+          }
+        </script>
+    </body>
+</html>

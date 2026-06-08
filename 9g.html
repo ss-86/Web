@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>9g exercise</title>
+    </head>
+
+    <body><p>Amazon Shipping Calculator</p>
+    <p>Orders $40 and below +$10 shipping.</p>
+    <p>Orders over $40 FREE shipping.</p>
+    <input onkeyup="calculateShipping();" class="js-cost-input" placeholder="Cost of order">
+    <button onclick="calculateShipping();">Calculate</button>
+    <p class="js-shipping-cost"></p>
+
+    <script>
+      const inputElement = document.querySelector('.js-cost-input');
+      const js_sc = document.querySelector('.js-shipping-cost');
+      function calculateShipping(){
+        let total;
+        let cost = Number(inputElement.value) * 100;
+        if (cost <= 4000) {
+          total = (cost + 1000)/100;
+        }
+        else total = cost / 100;
+        js_sc.innerHTML = `total = ${total}`;
+      }
+
+    </script>
+
+    </body>
+</html>
